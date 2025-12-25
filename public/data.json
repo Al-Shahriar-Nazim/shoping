@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "description": "High-quality Bluetooth headphones with noise cancellation.",
+    "currentBidPrice": 120,
+    "timeLeft": "2h 15m",
+    "bidsCount": 14,
+    "image": "https://i.ibb.co.com/hp9r79W/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "Gaming Keyboard",
+    "description": "RGB mechanical keyboard with blue switches.",
+    "currentBidPrice": 75,
+    "timeLeft": "1h 05m",
+    "bidsCount": 9,
+    "image": "https://i.ibb.co.com/9Hs9LyVG/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Smart Watch",
+    "description": "Water-resistant smartwatch with health tracking.",
+    "currentBidPrice": 98,
+    "timeLeft": "3h 40m",
+    "bidsCount": 21,
+    "image": "https://i.ibb.co.com/HLNxvnqp/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "DSLR Camera",
+    "description": "Professional DSLR camera with 24MP lens.",
+    "currentBidPrice": 450,
+    "timeLeft": "45m",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co.com/d0dwd2t9/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "Gaming Chair",
+    "description": "Comfortable ergonomic gaming chair.",
+    "currentBidPrice": 180,
+    "timeLeft": "6h 10m",
+    "bidsCount": 11,
+    "image": "https://i.ibb.co.com/V02KwB9F/Bid5-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Laptop",
+    "description": "Thin and powerful laptop suitable for work and gaming.",
+    "currentBidPrice": 720,
+    "timeLeft": "1d 3h",
+    "bidsCount": 33,
+    "image": "https://i.ibb.co.com/4Z2fzWhh/Bid6-min.png"
+  }
+]
